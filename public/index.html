@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f2">
+    <title>DairySense AI | Godavari Milk</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="DairySense AI home">
+          <span class="brand-mark" aria-hidden="true">D</span>
+          <span><strong>DairySense</strong><small>GODAVARI MILK</small></span>
+        </a>
+        <div class="sidebar-label">YOUR ASSISTANT</div>
+        <div class="sidebar-card">
+          <span class="status-dot"></span>
+          <div><strong>Operations analyst</strong><small>Collection · Quality · Stock</small></div>
+        </div>
+        <div class="sidebar-note">
+          <span class="note-icon" aria-hidden="true">i</span>
+          <p>Answers are based on the CSV records in your local <code>data</code> folder.</p>
+        </div>
+        <div class="sidebar-footer"><span class="status-dot"></span> Private on this computer</div>
+      </aside>
+
+      <section class="main-panel" aria-label="DairySense chat">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">D</span><strong>DairySense</strong></div>
+          <div class="connection"><span class="status-dot" id="health-dot"></span><span id="health-label">Connecting…</span></div>
+        </header>
+
+        <div class="chat-scroll" id="chat-scroll">
+          <div class="conversation" id="conversation" aria-live="polite">
+            <section class="welcome" id="welcome">
+              <span class="welcome-icon" aria-hidden="true">D</span>
+              <div class="eyebrow">YOUR DAIRY OPERATIONS ASSISTANT</div>
+              <h1>Good decisions<br><span>start with good data.</span></h1>
+              <p>Ask a question about milk collection, quality, distribution, or stock. I’ll look through your records and explain what I find.</p>
+              <div class="suggestions" aria-label="Suggested questions">
+                <button type="button" class="suggestion"><span>↘</span> Which centre collected less milk than usual?</button>
+                <button type="button" class="suggestion"><span>◉</span> Are there unusual changes in milk quality?</button>
+                <button type="button" class="suggestion"><span>⇄</span> How much milk was collected versus distributed?</button>
+                <button type="button" class="suggestion"><span>▤</span> Is there a difference between expected and actual stock?</button>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <div class="composer-wrap">
+          <form id="chat-form" class="composer">
+            <label class="sr-only" for="question">Ask DairySense a question</label>
+            <textarea id="question" rows="1" maxlength="4000" placeholder="Ask about your dairy operations…" required></textarea>
+            <button class="send-button" id="send-button" type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+          <p class="disclaimer">DairySense can make mistakes. Verify important operational decisions.</p>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
